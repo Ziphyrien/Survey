@@ -18,7 +18,7 @@
     "@sveltejs/vite-plugin-svelte": "^7.3.2",
     "@tailwindcss/vite": "^4.3.5",
     "svelte": "^5.59.2",
-    "svelte-check": "^4.7.8",
+    "svelte-check": "^4.7.9",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
     "vite-plus": "0.2.6"
