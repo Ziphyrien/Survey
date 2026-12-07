@@ -33,7 +33,7 @@
       "name": "@survey/ui",
       "version": "0.0.1",
       "dependencies": {
-        "@paper-design/shaders": "^0.0.83",
+        "@paper-design/shaders": "^0.0.84",
         "bits-ui": "^2.22.0",
       },
       "devDependencies": {
@@ -174,7 +174,7 @@
 
     "@oxlint/plugins": ["@oxlint/plugins@1.73.0", "", {}, "sha512-OhgMQeMmZA0dcFcX4/priaJZWdFECxiClgq6mRX6aatZEcV9PbKC3P3/v8U1hVjviT1i5U+vR8lAtBV6m4FXAA=="],
 
-    "@paper-design/shaders": ["@paper-design/shaders@0.0.83", "", {}, "sha512-RoTFb0SAUyUZqpysYYWpnZgHafgYYhgclpN6C2XVlLYQKF4WwaHjydDS7y0G+jjY8BA4EbCu7F2Lfsj+NllBgg=="],
+    "@paper-design/shaders": ["@paper-design/shaders@0.0.84", "", {}, "sha512-Ujcxv+nMB6Mvp7Ew3fRWU/QtEXSxR4KOZTKrgMkVV7Q66EEuDlhpFasbMcmIs9Qd2mzfnIGDxpYCTS0Q1gdQxA=="],
 
     "@polka/url": ["@polka/url@1.0.0-next.29", "", {}, "sha512-wwQAWhWSuHaag8c4q/KN/vCoeOJYshAIvMQwD4GpSb3OiZklFfvAgmj0VCBBImRpuF/aFgIRzllXlVX93Jevww=="],
 
