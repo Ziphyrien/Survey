@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@paper-design/shaders": "^0.0.84",
-    "bits-ui": "^2.24.2"
+    "bits-ui": "^2.24.3"
   },
   "devDependencies": {
     "@capsizecss/core": "^4.1.4",
